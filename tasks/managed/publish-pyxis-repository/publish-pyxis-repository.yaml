@@ -156,7 +156,7 @@ spec:
         - name: sourceDataArtifact
           value: $(params.sourceDataArtifact)
     - name: publish-pyxis-repository
-      image: quay.io/konflux-ci/release-service-utils@sha256:1ce2457923e826e961f45b3baf1f060145f15f07d476065b4342068ab6e67430
+      image: quay.io/redhat-user-workloads-stage/konflux-release-service-tenant/release-service-utils@sha256:c01c067f48d0468eb75c51fb06ea22fea1340b1d30db38a2f30650b930ed9b5f
       computeResources:
         limits:
           memory: 128Mi
